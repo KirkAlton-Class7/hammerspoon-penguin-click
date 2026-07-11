@@ -23,6 +23,13 @@ Open Hammerspoon once after installation so macOS can register it.
 
 ## Install Penguin Click
 
+Choose one installation method.
+
+### Option 1: Manual Install
+
+Manual install is best when you want predictable file placement or you are
+working from a Git repository.
+
 Copy the Spoon into Hammerspoon's Spoon directory:
 
 ```sh
@@ -35,6 +42,16 @@ If you are installing from the current local copy, the target path should be:
 ```text
 ~/.hammerspoon/Spoons/PenguinClick.spoon
 ```
+
+### Option 2: Import With Hammerspoon
+
+Double-click `PenguinClick.spoon` in Finder to import it with Hammerspoon.
+
+> [!NOTE]
+> Importing a Spoon is not the same as opening a normal folder. Finder hands the
+> `.spoon` bundle to Hammerspoon, and Hammerspoon imports the physical Spoon
+> into `~/.hammerspoon/Spoons/`. If you double-click a working copy from a repo,
+> that file bundle will be moved into Hammerspoon's Spoon directory.
 
 ## Load the Spoon
 
