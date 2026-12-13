@@ -1,0 +1,20 @@
+---
+observations:
+  - id: EVID-001
+    type: git_metadata
+    source_id: SRC-001
+    quote_or_summary: The source revision contains 7 regular tracked files.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High
+  - id: EVID-002
+    type: documentation
+    source_id: SRC-002
+    quote_or_summary: Project README is present at the cited revision.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High
+  - id: EVID-003
+    type: subproject_docs
+    source_id: SRC-003
+    quote_or_summary: Subproject README is present at the cited revision.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High

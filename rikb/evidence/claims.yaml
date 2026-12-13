@@ -1,0 +1,58 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+  - id: CLAIM-002
+    statement: Subproject README is tracked at PenguinClick.spoon/README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+  - id: CLAIM-003
+    statement: The source revision contains 7 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+  - id: CLAIM-004
+    statement: The README introduction mentions icons.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3

@@ -1,0 +1,19 @@
+---
+id: REPO-001
+type: repository
+name: hammerspoon-penguin-click
+purpose: The README introduction mentions icons.
+repository_type:
+  - document collection
+languages_by_file_extension:
+  Markdown: 3
+source_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

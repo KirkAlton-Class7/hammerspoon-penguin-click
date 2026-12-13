@@ -1,0 +1,21 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: 21d3a1ddff42b35f15bffeb86d6ae5ca4e854650
+  - id: SRC-003
+    type: subproject_docs
+    version_or_commit: c25b58a73d8b65ef703c7e75ee922ae964a5fcb3
+    related_evidence:
+      - EVID-003
+    repo_relative_path: PenguinClick.spoon/README.md
+    git_blob: 2db868bf44ba8aef78ba5fc2d72cc95707a4a47f

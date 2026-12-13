@@ -1,0 +1,16 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: PenguinClick.spoon/README.md
+    evidence:
+      - EVID-003
+    file_id: FILE-002

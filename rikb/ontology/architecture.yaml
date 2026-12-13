@@ -1,0 +1,8 @@
+---
+scope: Repository structure at the recorded revision
+repository_id: REPO-001
+component_ids:
+  - COMP-001
+  - COMP-002
+deployment_state: unknown
+trust_boundaries: unverified
